@@ -17,7 +17,23 @@ My experience spans web applications and backend services as well as machine lea
 | Backend | Node.js · FastAPI · ASP.NET Core · REST APIs |
 | Data and deployment | SQL · MySQL · Git · Docker |
 
-## Selected work
+## Featured portfolio projects
+
+**[Evidence Atlas](https://github.com/muhibsiddiqi/evidence-atlas)** · AI Engineering
+
+A document question answering workspace that combines hybrid retrieval with source citations and evaluation. Includes PDF ingestion and an optional local language model.
+
+**[SignalDesk](https://github.com/muhibsiddiqi/signaldesk)** · Software Engineering
+
+An incident management application with a Next.js interface and a transactional FastAPI backend. Includes response workflows and SLA monitoring.
+
+**[FleetGuard ML](https://github.com/muhibsiddiqi/fleetguard-ml)** · ML Engineering
+
+A predictive maintenance pipeline with chronological model validation and risk scoring. Includes batch inference and drift monitoring using synthetic telemetry.
+
+The repositories include the implementation and local setup instructions as well as automated tests.
+
+## Academic work and practice
 
 **[Radiology Report Generator](https://github.com/muhibsiddiqi/radiology-report-generator)**
 
