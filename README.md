@@ -19,13 +19,13 @@ My experience spans web applications and backend services as well as machine lea
 
 ## Selected work
 
-**[Radiology Report Generator](https://github.com/muhibsiddiqi/Cardiology_Report)**
+**[Radiology Report Generator](https://github.com/muhibsiddiqi/radiology-report-generator)**
 
 A collaborative academic project that connects the R2Gen model to a Streamlit interface for generating text reports from chest X ray images. Includes image preprocessing and PDF generation.
 
-**[FastAPI Deployment Practice](https://github.com/muhibsiddiqi/fastapi)**
+**[FastAPI Deployment Practice](https://github.com/muhibsiddiqi/fastapi/tree/portfolio-cleanup)**
 
-A fork exploring API development and Docker deployment. The repository includes an example endpoint and workflow experiments.
+A fork exploring API development and Docker deployment. The repository includes an example endpoint and workflow experiments. The linked cleanup branch contains the documented local setup.
 
 **[CricZone](https://github.com/muhibsiddiqi/CricZone)**
 
@@ -33,7 +33,12 @@ An academic database project concept for exploring player and team statistics. T
 
 ## Other repositories
 
-I also keep reference notebooks for [number plate recognition](https://github.com/muhibsiddiqi/Customer-Vehicle-Detection-and-Segmentation), [facial expression classification](https://github.com/muhibsiddiqi/Emotion-Detector-), [Fashion MNIST](https://github.com/muhibsiddiqi/Clothes-Classification) and [rule based degree verification](https://github.com/muhibsiddiqi/HEC-Degree-Verification). These are forks with the original authors credited in each repository.
+I also keep reference notebooks in the following repositories. Each is a fork with the original authors credited in its README.
+
+* [Vehicle number plate recognition](https://github.com/muhibsiddiqi/vehicle-number-plate-recognition)
+* [Facial expression classification](https://github.com/muhibsiddiqi/facial-expression-classification)
+* [Fashion MNIST](https://github.com/muhibsiddiqi/fashion-mnist-classification)
+* [Rule based degree verification](https://github.com/muhibsiddiqi/degree-requirements-checker)
 
 ## Let's connect
 
