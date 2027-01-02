@@ -23,15 +23,21 @@ My experience spans web applications and backend services as well as machine lea
 
 A document question answering workspace that combines hybrid retrieval with source citations and evaluation. Includes PDF ingestion and an optional local language model.
 
+[Try the live demo](https://muhibsiddiqi.github.io/evidence-atlas/)
+
 **[SignalDesk](https://github.com/muhibsiddiqi/signaldesk)** · Software Engineering
 
 An incident management application with a Next.js interface and a transactional FastAPI backend. Includes response workflows and SLA monitoring.
+
+[Try the live demo](https://muhibsiddiqi.github.io/signaldesk/)
 
 **[FleetGuard ML](https://github.com/muhibsiddiqi/fleetguard-ml)** · ML Engineering
 
 A predictive maintenance pipeline with chronological model validation and risk scoring. Includes batch inference and drift monitoring using synthetic telemetry.
 
-The repositories include the implementation and local setup instructions as well as automated tests.
+[Try the live demo](https://muhibsiddiqi.github.io/fleetguard-ml/)
+
+The public demos run directly in the browser. The repositories include the complete local application implementations and setup instructions as well as automated tests.
 
 ## Academic work and practice
 
